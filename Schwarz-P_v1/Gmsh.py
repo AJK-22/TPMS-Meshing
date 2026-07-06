@@ -2,7 +2,6 @@ import numpy as np
 import gmsh
 import sys
 from scipy.io import loadmat
-import matplotlib.pyplot as plt
 
 def TPMS(p,Size):
     val = np.sum(np.cos(2*np.pi*p/Size),axis=1)
